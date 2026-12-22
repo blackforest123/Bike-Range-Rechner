@@ -1,0 +1,6 @@
+{
+  "name": "Monte 26 – Reichweite & Ladestopp",
+  "description": "Offline-fähiger Reichweiten- und Ladestopp-Rechner für das DIY Omnium Mini-Max (Bafang M510, 48 V / 15 Ah) – optimiert für iPhone und Chrome auf iOS.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
